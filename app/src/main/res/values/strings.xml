@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Learn Explicit Intent</string>
+    <string name="user_1">User 1</string>
+    <string name="user_2">User 2</string>
+    <string name="send">Send</string>
+    <string name="type_a_message">Type a message</string>
+    <string name="switch_to_user_1">Pindah ke User 1</string>
+    <string name="switch_to_user_2">Pindah ke User 2</string>
+</resources>
